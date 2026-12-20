@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 双向协作"
+  short_description: "Coordinate a worker, review results and request revisions"
+  default_prompt: "Use $ai-collaboration to delegate an authorized task, review it and report verified results."
